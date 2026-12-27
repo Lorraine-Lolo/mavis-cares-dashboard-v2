@@ -40,4 +40,4 @@ Tech: React, Vite, Firebase, Supabase, Netlify, PWA
 <img src="last-report.png" width="700" />
 
 ### Navigation Menu - All Pages
-<img src="navigation.png" width="700" />
+<img src="navigation.png" width="500" />
