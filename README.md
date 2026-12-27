@@ -18,3 +18,20 @@ Special Feature:
 - PWA - Installable as an app on the home screen, so carers just tap the icon. No need to open Chrome or Edge.
 
 Tech: React, Vite, Firebase, Supabase, Netlify, PWA
+
+## Screenshots
+
+### Home - Our Family
+[Screenshot coming soon]
+
+### Patient Profile
+[Screenshot coming soon]
+
+### Day Report
+[Screenshot coming soon]
+
+### Night Report
+[Screenshot coming soon]
+
+### Handover
+[Screenshot coming soon]
