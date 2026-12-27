@@ -35,3 +35,6 @@ Tech: React, Vite, Firebase, Supabase, Netlify, PWA
 
 ### Handover
 [Screenshot coming soon]
+
+### Navigation Menu - All Pages
+![Navigation Menu](navigation.jpg)
