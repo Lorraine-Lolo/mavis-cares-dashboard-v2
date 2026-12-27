@@ -22,22 +22,22 @@ Tech: React, Vite, Firebase, Supabase, Netlify, PWA
 ## Screenshots
 
 ### Home - Our Family
-<img src="home.png" width="300" />
+<img src="home.png" width="700" />
 
 ### Patient Profile
-<img src="patient-profile.png" width="300" />
+<img src="patient-profile.png" width="700" />
 
 ### Day Report
-<img src="day-report.png" width="300" />
+<img src="day-report.png" width="700" />
 
 ### Night Report
-<img src="night-report.png" width="300" />
+<img src="night-report.png" width="700" />
 
 ### Handover
-<img src="handover.png" width="300" />
+<img src="handover.png" width="700" />
 
 ### Last Report
-<img src="last-report.png" width="300" />
+<img src="last-report.png" width="700" />
 
 ### Navigation Menu - All Pages
-<img src="navigation.png" width="300" />
+<img src="navigation.png" width="700" />
