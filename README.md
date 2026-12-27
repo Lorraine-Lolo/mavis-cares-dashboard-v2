@@ -22,19 +22,23 @@ Tech: React, Vite, Firebase, Supabase, Netlify, PWA
 ## Screenshots
 
 ### Home - Our Family
-[Screenshot coming soon]
+![Home](home.png)
 
 ### Patient Profile
-[Screenshot coming soon]
+![Patient Profile](patient-profile.png)
 
 ### Day Report
-[Screenshot coming soon]
+![Day Report](day-report.png)
 
 ### Night Report
-[Screenshot coming soon]
+![Night Report](night-report.png)
 
 ### Handover
-[Screenshot coming soon]
+![Handover](handover.png)
+
+### Last Report
+![Last Report](last-report.png)
 
 ### Navigation Menu - All Pages
-![Navigation Menu](navigation.jpg)
+![Navigation Menu](navigation.png)
+
