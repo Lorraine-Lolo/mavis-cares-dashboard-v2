@@ -4,7 +4,7 @@ Live App: https://mavis-cares-and-nurses.netlify.app
 
 A care management dashboard for Mavis Cares and Nurses, built for carers to manage patients, daily care, and handovers easily from their phones.
 
-Built with React + Firebase + Supabase + Netlify + PWA
+Built with React + Firebase + Supabase + Netlify + PWA + Vite
 
 Features:
 - Log In / Log Out for staff
